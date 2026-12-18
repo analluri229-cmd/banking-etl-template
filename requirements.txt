@@ -1,0 +1,7 @@
+snowflake-connector-python[pandas]>=3.12
+python-dotenv
+pandas
+pyarrow
+plotly
+streamlit
+playwright
